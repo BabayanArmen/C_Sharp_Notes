@@ -206,6 +206,8 @@ public class Chapter3
         Console.WriteLine(aaaa.Equals(aaaa));
         Console.WriteLine("aaaa".Equals("aaaa"));
 
+        Console.WriteLine("Finali fixed gitignore");
+
         
     }
 }
