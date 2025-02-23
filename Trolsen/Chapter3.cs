@@ -173,7 +173,7 @@ public class Chapter3
 
         string someString = "a, b, c, d, e, f, g";
         var someNewStringArray = someString.Split(",");
-        foreach (var x in someNewStringArray)
+        foreach (var x in someNewStringArray) 
         {
             Console.WriteLine(x);
         }
@@ -207,7 +207,66 @@ public class Chapter3
         Console.WriteLine("aaaa".Equals("aaaa"));
 
         Console.WriteLine("Finali fixed gitignore");
+        
+        ////// String Comparison Behavior
 
+        string somestring = "some string";
+        string asb = somestring.ToUpper();
+        Console.WriteLine(asb);
+
+
+        //////////////////////// Narrowing and Widening Data Type Conversions //////////
+        
+        short num1 = 300;
+        short num2 = 300;
+        var num3 = num1 + num2;
+        // short num3 = (short)(num1 + num2);
+        // short num3 = Add(num1, num2);
+        
+        int num4 = 1;
+        int num5 = 2;
+        long num6 = num4 + num5;
+        
+        //////////////////////////// keyword checked ///////////////
+        
+        // byte b1 = 100;
+        // byte b2 = 255;
+        // byte b3 = (byte)(b1 + b2); //// outputs 94, data overflowing
+
+        try
+        {
+            byte b1 = 100;
+            byte b2 = 255;
+            byte b3 = checked((byte)(b1 + b2));
+            
+            //// or checked on block scope
+            // checked
+            // {
+            //     byte b1 = 100;
+            //     byte b2 = 255;
+            //     byte b3 = (byte)(b1 + b2); 
+            // }
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine(ex.Message);            
+        }
+        
+        ///// keyword unchecked do opposite action
+
+
+        var xxxx = 8;
+        xxxx = 5;
+        Console.WriteLine(xxxx);
+        
+        
+        
+        // TODO  nayel pattern matching /// 166
         
     }
+
+    private short Add(short num1, short num2)
+    {
+        return (short)(num1 + num2);
+    } 
 }
