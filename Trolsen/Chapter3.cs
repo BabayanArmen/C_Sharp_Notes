@@ -93,7 +93,7 @@ public class Chapter3
         DateTime x = now.ToUniversalTime();
         Console.WriteLine(x);  //// 2/19/2025 12:50:53 PM
         
-        //////////////// TimSpan ///////////
+        //////////////// TimeSpan ///////////
         TimeSpan timeSpan = now - x;
         // Console.WriteLine(timeSpan);
         // Console.WriteLine(timeSpan.Ticks);
@@ -213,6 +213,16 @@ public class Chapter3
         string somestring = "some string";
         string asb = somestring.ToUpper();
         Console.WriteLine(asb);
+        
+        // TODO ////
+        // Modifying String Comparison Behavior
+        //
+        // CurrentCulture
+        //     CurrentCultureIgnoreCase
+        // InvariantCulture
+        //     InvariantCultureIgnoreCase
+        // Ordinal
+        //     OrdinalIgnoreCare
 
 
         //////////////////////// Narrowing and Widening Data Type Conversions //////////
