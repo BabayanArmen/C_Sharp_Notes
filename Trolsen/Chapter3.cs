@@ -272,7 +272,13 @@ public class Chapter3
         
         
         // TODO  nayel pattern matching /// 166
-        
+
+        char c = 'f';
+        if (c is >= 'a' and <= 'z' or >= 'A' and <= 'Z')
+        {
+            Console.WriteLine(c.ToString());
+        }
+
     }
 
     private short Add(short num1, short num2)
