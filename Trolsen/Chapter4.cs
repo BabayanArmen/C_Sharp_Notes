@@ -38,6 +38,18 @@ public class Chapter4
             Console.WriteLine(intArray[i]);
         }
 
+        int[] nums = [1, 2, 3];
+
+        foreach (var num in nums)
+        {
+            Console.WriteLine(num);
+        }
+
+        var implicitArray = new int[] { 1, 2, 3 };
+
+        int x = 10;
+        Console.WriteLine(x.GetType());
+
 
     }
 }
