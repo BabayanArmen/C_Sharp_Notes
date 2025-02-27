@@ -214,7 +214,7 @@ public class Chapter3
         string asb = somestring.ToUpper();
         Console.WriteLine(asb);
         
-        // TODO ////
+        // TODO  if/else with Pattern Matching
         // Modifying String Comparison Behavior
         //
         // CurrentCulture
@@ -278,11 +278,59 @@ public class Chapter3
         {
             Console.WriteLine(c.ToString());
         }
+        
+        //// TODO nayel DayOfWeek
+        //// Pattern Matching, type pattern
+
+        string someResult1 = switchCaseMetod1(567);
+        Console.WriteLine(someResult1);
+        
+        string someResult2 = switchCaeMethod2(10);
+        Console.WriteLine(someResult1);
+        
+        string someResult3 = switchCaeMethod3("a", "b");
+        Console.WriteLine(someResult3);
+
 
     }
 
     private short Add(short num1, short num2)
     {
         return (short)(num1 + num2);
-    } 
+    }
+
+    private string switchCaseMetod1(int value)
+    {
+        switch (value)
+        {
+            case 5 :
+                return "five";
+                break;
+            case 10 :
+                return "ten";
+                break;
+            default:
+                return "default";
+        }
+    }
+
+    private string switchCaeMethod2(int value)
+    {
+        return value switch
+        {
+            1 => "one",
+            10 => "ten",
+            _ => "default",
+        };
+    }
+
+    private string switchCaeMethod3(string a, string b)
+    {
+        return (a, b) switch
+        {
+            ("a", "b") => "a and b",
+            ("c", "d") => "c  and d",
+            (_, _) => "default"
+        };
+    }
 }

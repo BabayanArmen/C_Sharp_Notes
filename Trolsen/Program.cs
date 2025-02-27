@@ -6,7 +6,9 @@
         {
             Console.WriteLine("Trolsen");
 
-            (new Chapter3()).Run();
+            // (new Chapter3()).Run();
+
+            (new Chapter4()).Run();
         }
     }
 }
