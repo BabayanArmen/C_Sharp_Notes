@@ -50,6 +50,57 @@ public class Chapter4
         int x = 10;
         Console.WriteLine(x.GetType());
 
+        // RectangularMulitdimentionalArray();
+        JaggedMultidimentionalArray();
+
+        var xxx = new string[3];
+        names.CopyTo();
+
 
     }
+
+    private void RectangularMulitdimentionalArray()
+    {
+        int[,] myMartix = new int[3, 4];
+
+        for (int i = 0; i < 3; i++)
+        {
+            for (int j = 0; j < 4; j++)
+            {
+                myMartix[i, j] = i * j;
+            }
+        }
+
+        for (int i = 0; i < myMartix.GetLength(0); i++)
+        {
+            for (int j = 0; j < myMartix.GetLength(1); j++)
+            {
+                Console.Write(myMartix[i, j]);
+            }
+            Console.WriteLine();
+        }
+    }
+
+    private void JaggedMultidimentionalArray()
+    {
+        int[][] jaggedArray = new int[5][];
+        for (int i = 0; i < jaggedArray.Length; i++)
+        {
+            jaggedArray[i] = new int[i + 3];
+            for (int j = 0; j < jaggedArray[i].Length; j++)
+            {
+                jaggedArray[i][j] = i + j;
+            }
+        }
+
+        for (int i = 0; i < jaggedArray.Length; i++)
+        {
+            for (int j = 0; j < jaggedArray[i].Length; j++)
+            {
+                Console.Write(jaggedArray[i][j]);
+            }
+            Console.WriteLine();
+        }
+    }
+    
 }
