@@ -6,58 +6,120 @@ public class Chapter4
     {
         Console.WriteLine("chanpter 4");
 
-        int[] numbers = new int[3];
-        numbers[0] = 1;
-        numbers[1] = 2;
-        numbers[2] = 3;
-
-        foreach (int number in numbers)
-        {
-            Console.WriteLine(number);
-        }
-
-        string[] names = new string[3];
-        names[0] = "Alex";
-        names[1] = "Bob";
-        names[2] = "Jack";
-
-        foreach (string name in names)
-        {
-            Console.WriteLine(name);
-        }
-
-        ////  Array Initialization Syntax
-        string[] stringsArray1 = new string[] { "aaaa", "bbbb", "cccc" };
-
-        bool[] boolArray = { true, false, true };
-
-        int[] intArray = new int[3] { 1, 2, 3 };
-
-        for (int i = 0; i < intArray.Length; i++)
-        {
-            Console.WriteLine(intArray[i]);
-        }
-
-        int[] nums = [1, 2, 3];
-
-        foreach (var num in nums)
-        {
-            Console.WriteLine(num);
-        }
-
-        var implicitArray = new int[] { 1, 2, 3 };
-
-        int x = 10;
-        Console.WriteLine(x.GetType());
+        // int[] numbers = new int[3];
+        // numbers[0] = 1;
+        // numbers[1] = 2;
+        // numbers[2] = 3;
+        //
+        // foreach (int number in numbers)
+        // {
+        //     Console.WriteLine(number);
+        // }
+        //
+        // string[] names = new string[3];
+        // names[0] = "Alex";
+        // names[1] = "Bob";
+        // names[2] = "Jack";
+        //
+        // foreach (string name in names)
+        // {
+        //     Console.WriteLine(name);
+        // }
+        //
+        // ////  Array Initialization Syntax
+        // string[] stringsArray1 = new string[] { "aaaa", "bbbb", "cccc" };
+        //
+        // bool[] boolArray = { true, false, true };
+        //
+        // int[] intArray = new int[3] { 1, 2, 3 };
+        //
+        // for (int i = 0; i < intArray.Length; i++)
+        // {
+        //     Console.WriteLine(intArray[i]);
+        // }
+        //
+        // int[] nums = [1, 2, 3];
+        //
+        // foreach (var num in nums)
+        // {
+        //     Console.WriteLine(num);
+        // }
+        //
+        // var implicitArray = new int[] { 1, 2, 3 };
+        //
+        // int x = 10;
+        // Console.WriteLine(x.GetType());
 
         // RectangularMulitdimentionalArray();
-        JaggedMultidimentionalArray();
+        // JaggedMultidimentionalArray();
+        
+        // Clear()
+        //      This static method sets a range of elements in the array to empty values (0 for numbers, 
+        //      null for object references, false for Booleans).
+        // CopyTo()
+        //      This method is used to copy elements from the source array into the destination array.
+        // Length
+        //      This property returns the number of items within the array.
+        // Rank
+        //      This property returns the number of dimensions of the current array.
+        // Reverse()
+        //      This static method reverses the contents of a one-dimensional array.
+        // Sort()
+        //      This static method sorts a one-dimensional array of intrinsic types. If the elements in 
+        //      the array implement the IComparer interface, you can also sort your custom types (see 
+        //      Chapters 8 and 10).
 
-        var xxx = new string[3];
-        names.CopyTo();
+        var copyFrom = new string[]{"first", "second", "third"};
+        // var copyTo = new string[3];
+        // copyFrom.CopyTo(copyTo, 0);
+        // foreach (var varable in copyTo)
+        // {
+        //     Console.WriteLine(varable);
+        // }
 
+        var reversedArray = copyFrom.Reverse();
+        
+        //// TODO
+        /// ինչի համար են զանգվածներում Index, Range
+        /// example
+        /// Index idx = ^i;  //// Index can not be 0
+        /// Range = 0..2;
 
+        // int[] someArrayRangeExample = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+        // Range r = 1..4;
+        // foreach (var someId in someArrayRangeExample[r])
+        // {
+        //     Console.WriteLine(someId);
+        // }
+
+        // Index idx1 = 0;
+        // Index idx2 = 0;
+        // Range r2 = idx1..idx2;
+        //
+        // int[] someArrayRangeExample2 = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+        //
+        // int[] aaa = someArrayRangeExample2[..];
+        // int[] bbb = someArrayRangeExample2[0..^0];
+        // int[] cccc = someArrayRangeExample2[0..9];
+        
+        //// TODO The index from end operator (^) specifies that the index is relative to the end of the sequence.
+        //// what is this
+
+        // int[] foo = [1, 2,3];
+        // var foo = new int[] { 1, 2, 3 }; ///// var ի հետ անպայման պետք է new գրվի
+        // int[] foo = new int[] { 1, 2, 3 };
+        // int[] foo = { 1, 2, 3 };
+        // foreach (var VARIABLE in foo)
+        // {
+        //     Console.WriteLine(VARIABLE);
+        // }
+        
+        //////////////////////////////////// Undeerstanding Methods ////////////////////
+        int addRes = AddExpression(2, 3);
+        Console.WriteLine(addRes);
     }
+
+    private int AddExpression(int x, int y) => x + y; 
 
     private void RectangularMulitdimentionalArray()
     {
@@ -102,5 +164,7 @@ public class Chapter4
             Console.WriteLine();
         }
     }
+
+
     
 }
