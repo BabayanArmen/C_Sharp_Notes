@@ -124,7 +124,19 @@ public class Chapter4
         Console.WriteLine("Before call: X - {0}. Y - {1}", x, y);
         Console.WriteLine("Answer is : {0}", NoModifier(x, y));
         Console.WriteLine("After call: X - {0}. Y - {1}", x, y);
+
+        int sum;
+        OutModifier(1, 2, out sum);
+        Console.WriteLine(sum);
         
+        OutModifier(2, 3, out int sum2);
+        Console.WriteLine(sum2);
+
+        MultipleOutParamert(out int xx, out string name, out bool c);
+        Console.WriteLine(xx);
+        Console.WriteLine(name);
+        Console.WriteLine(c);
+
     }
 
     private int AddExpression(int x, int y) => x + y;
@@ -135,6 +147,18 @@ public class Chapter4
         x = 10000;
         y = 88888;
         return ans;
+    }
+
+    private void OutModifier(int x, int y, out int sum)
+    {
+        sum = x + y;
+    }
+
+    private void MultipleOutParamert(out int xx, out string name, out bool c)
+    {
+        xx = 5;
+        name = "John";
+        c = true;
     }
     
     
