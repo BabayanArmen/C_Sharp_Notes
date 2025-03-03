@@ -117,10 +117,27 @@ public class Chapter4
         //////////////////////////////////// Undeerstanding Methods ////////////////////
         int addRes = AddExpression(2, 3);
         Console.WriteLine(addRes);
-        /// soem changes
+        //// inner functions-methods
+        
+        //////// Method Parametrs /////////
+        int x = 3, y = 4;
+        Console.WriteLine("Before call: X - {0}. Y - {1}", x, y);
+        Console.WriteLine("Answer is : {0}", NoModifier(x, y));
+        Console.WriteLine("After call: X - {0}. Y - {1}", x, y);
+        
     }
 
-    private int AddExpression(int x, int y) => x + y; 
+    private int AddExpression(int x, int y) => x + y;
+
+    private int NoModifier(int x, int y)
+    {
+        int ans = x + y;
+        x = 10000;
+        y = 88888;
+        return ans;
+    }
+    
+    
 
     private void RectangularMulitdimentionalArray()
     {
