@@ -137,6 +137,22 @@ public class Chapter4
         Console.WriteLine(name);
         Console.WriteLine(c);
 
+        double av1 = CalculateAvarage(1.2, 2.2, 3.3);
+        Console.WriteLine(av1);
+
+        double[] data = { 1.1, 2.2, 3.3, 4.4 };
+        double av2 = CalculateAvarage(data);
+        Console.WriteLine(av2);
+
+        DefaultValueArgument("aaa");
+        DefaultValueArgument("aaa", "bbb");
+        ////// One important thing to be aware of is that the value assigned to an optional parameter must be known 
+        //// at compile time and cannot be resolved at runtime
+
+        NamedArgumentsMethod(name: "Andrew", isAdmin: false);
+        NamedArgumentsMethod(isAdmin: true, name: "John");
+
+
     }
 
     private int AddExpression(int x, int y) => x + y;
@@ -159,6 +175,34 @@ public class Chapter4
         xx = 5;
         name = "John";
         c = true;
+    }
+
+    private double CalculateAvarage(params double[] values)
+    {
+        double sum = 0;
+        if (values.Length == 0)
+        {
+            return sum;
+        }
+
+        for (int i = 0; i < values.Length; i++)
+        {
+            sum = sum + values[i];
+        }
+
+        return sum/values.Length;
+    }
+
+    private void DefaultValueArgument(string a, string b = "b")
+    {
+        Console.WriteLine(a);
+        Console.WriteLine(b);
+    }
+
+    private void NamedArgumentsMethod(string name, bool isAdmin)
+    {
+        Console.WriteLine(name);
+        Console.WriteLine(isAdmin);
     }
     
     
