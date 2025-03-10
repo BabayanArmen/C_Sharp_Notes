@@ -251,6 +251,16 @@ public class Chapter4
         }
     }
 
+    private int Add(int a, int b)
+    {
+        return a + b;
+    }
+
+    private double Add(double a, double b)
+    {
+        return a + b;
+    }
+
 
     
 }
