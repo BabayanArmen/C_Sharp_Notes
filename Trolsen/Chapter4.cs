@@ -151,7 +151,18 @@ public class Chapter4
 
         NamedArgumentsMethod(name: "Andrew", isAdmin: false);
         NamedArgumentsMethod(isAdmin: true, name: "John");
+        
+        ///// params y misht petq a lini argumentneri verjum
+        /// cankali chi ogtagorcel named u positinoed argumentener mi tex
+        
+        //// method overloading i jamanak chi kareli haytararel metodner voronc argumentenry kunenan mekic avel modifikator. in int kam ref int kam sra nman baner
+        /// bajc ete meiajn mek metod a unenum mekic avel modifikator, da tuylateri a
 
+        
+        ////// null checking anelu tarberak e da anel exception qcelu jamanak
+        /// ArgumentNullException.ThrowIfNull(message)
+        
+        
         SomeEnum enumvalue = SomeEnum.A;
         // Console.WriteLine(enumvalue);
         Console.WriteLine(SomeEnum.A);
@@ -288,11 +299,4 @@ public class Chapter4
 
 
     
-}
-
-enum SomeEnum
-{
-    A = 1,
-    B = 2,
-    C = 3
 }
