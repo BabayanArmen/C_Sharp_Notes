@@ -189,6 +189,49 @@ public class Chapter4
         // Console.WriteLine("Text? {0}", (emailAndPhone | ContactPreferenceEnum.Text) == emailAndPhone);
 
 
+        /////////////////////////////// STRUCTS ////////////////////////////////
+
+        Point point;
+        point.x = 10;
+        point.y = 20;
+        point.Display();
+        point.Increment();
+        point.Display();
+        point.Decrement();
+        point.Display();
+        
+        //// you can create structure variables using the C# new keyword, which will invoke the structure’s default constructor
+        /// default constructor sets default value for every filed in the struct
+
+        Point point2 = new Point();
+        point2.Display();
+
+        PointWithConstructor point3 = new PointWithConstructor(1, 2);
+        point3.Display();
+        
+        //// now it is possible to declate parametrless contructor in structs
+        // public Point()
+        // {
+        //     x = 0;
+        //     y = 0;
+        // }
+        
+        //// it is also possible to intilize filedts in declaration
+        /// public int x = 10;
+        /// With this update, the parameterless constructor no longer needs to initialize the X and Y fields:
+        
+        
+        ////////////////////// read only structs ///////////////////////////////////////
+        //// declared ReadOnlyePoint code bellow
+        
+        //// you can declare individual fields of a struct as readonly
+        /// The readonly modifier can be applied to methods, properties, and property accessors
+
+        
+        // TODO 
+        /// Using ref Structs ???? why ? how?  nayel
+        
+        ///////////////////////////// Understanding Value Types and Reference Types ///////////////// 217
     }
 
     private int AddExpression(int x, int y) => x + y;
@@ -306,4 +349,62 @@ enum SomeEnum
     A = 1,
     B = 2,
     C = 3
+}
+
+struct Point
+{
+    public int x;
+    public int y;
+
+    public void Increment()
+    {
+        x++;
+        y++;
+    }
+
+    public void Decrement()
+    {
+        x--;
+        y--;
+    }
+
+    public void Display()
+    {
+        Console.WriteLine("x = {0}, y = {1}", x, y);
+    }
+}
+
+struct PointWithConstructor()
+{
+    public int x;
+    public int y;
+
+    public PointWithConstructor(int xPos, int yPos) : this()
+    {
+        x = xPos;
+        y = yPos;
+    }
+
+    public void Display()
+    {
+        Console.WriteLine("x = {0}, y = {1}", x, y);
+    }
+}
+
+readonly struct ReadOnlyePoint
+{ 
+    public int X { get; }
+    public int Y { get; }
+
+    public void Display()
+    {
+        Console.WriteLine("x = {0}, y = {1}", X, Y);
+    }
+
+    public ReadOnlyePoint(int xPos, int yPos)
+    {
+        X = xPos;
+        Y = yPos;
+    }
+
 }
