@@ -152,6 +152,31 @@ public class Chapter4
         NamedArgumentsMethod(name: "Andrew", isAdmin: false);
         NamedArgumentsMethod(isAdmin: true, name: "John");
 
+        SomeEnum enumvalue = SomeEnum.A;
+        // Console.WriteLine(enumvalue);
+        Console.WriteLine(SomeEnum.A);
+        // Console.WriteLine(SomeEnum(enumvalue));
+        // Console.WriteLine((int)SomeEnum.B == 2);
+
+        int value = 1;
+        Console.WriteLine(value == (int)SomeEnum.A);
+
+        Console.WriteLine((enumvalue | SomeEnum.B) == enumvalue);
+
+        // Console.WriteLine((true || false) == true);
+        
+        
+        /// TODO
+        /// ay sa anhaskanali e inch hamar e petq
+        /// ContactPreferenceEnum emailAndPhone = ContactPreferenceEnum.Email | 
+        // ContactPreferenceEnum.Phone;
+        // This allows you to check if one of the values exists in the combined value. For example, if you want to 
+        //     check to see which ContactPreference value is in emailAndPhone variable, you can use the following code:
+        // Console.WriteLine("None? {0}", (emailAndPhone | ContactPreferenceEnum.None) == emailAndPhone);
+        // Console.WriteLine("Email? {0}", (emailAndPhone | ContactPreferenceEnum.Email) == emailAndPhone);
+        // Console.WriteLine("Phone? {0}", (emailAndPhone | ContactPreferenceEnum.Phone) == emailAndPhone);
+        // Console.WriteLine("Text? {0}", (emailAndPhone | ContactPreferenceEnum.Text) == emailAndPhone);
+
 
     }
 
@@ -263,4 +288,11 @@ public class Chapter4
 
 
     
+}
+
+enum SomeEnum
+{
+    A = 1,
+    B = 2,
+    C = 3
 }
