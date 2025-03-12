@@ -300,3 +300,10 @@ public class Chapter4
 
     
 }
+
+enum SomeEnum
+{
+    A = 1,
+    B = 2,
+    C = 3
+}
