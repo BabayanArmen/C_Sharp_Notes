@@ -233,7 +233,14 @@ public class Chapter4
         
         ///////////////////////////// Understanding Value Types and Reference Types ///////////////// 217
         
-        //// Understanding C# Nullable Types //// 224 
+        //// Understanding C# Nullable Types //// 224
+        
+        //// TODO
+        /// inch a annotations y?
+        //// inchu ete inchvor class i method veradardznum a int, et veradardzrac int y uni Value  HasValue, isk sovorakan int chuni?
+        
+        
+        /////////////////// Understanding Tuples (New/Updated 7.0)
     }
 
     private int AddExpression(int x, int y) => x + y;
