@@ -239,8 +239,71 @@ public class Chapter4
         /// inch a annotations y?
         //// inchu ete inchvor class i method veradardznum a int, et veradardzrac int y uni Value  HasValue, isk sovorakan int chuni?
         
-        
         /////////////////// Understanding Tuples (New/Updated 7.0)
+
+        (int, string) someTupple1 = (2, "sas");
+        Console.WriteLine(someTupple1.Item1);
+        Console.WriteLine(someTupple1.Item2);
+
+        (int age, string name) someTupple2 = (23, "John");
+        Console.WriteLine(someTupple2.age);
+        Console.WriteLine(someTupple2.name);
+        
+        var someTupple3 = (age: 23, name: "John");
+        Console.WriteLine(someTupple3.age);
+        Console.WriteLine(someTupple3.name);
+
+        someTupple3.name = "Smith";
+        Console.WriteLine(someTupple3.name);
+        
+        var someTupple4 = new {Name = "John", Age = 23};
+        Console.WriteLine(someTupple4.Name);
+        Console.WriteLine(someTupple4.Age);
+        
+        ///// tuple comparation
+        (int a, int b) t1 = (1, 2);
+        (long addRes, long b) t2 = (1, 2);
+        Console.WriteLine(t1 == t2);  //// true
+        
+        ///// method with ref , just to remember
+        int xxxx = 5;
+        SomeMethodWithRefParam(ref xxxx);
+        Console.WriteLine(xxxx);
+        
+        SomeMethodWithOutputs(out int a, out int b, out bool cc);
+        Console.WriteLine(a);
+        Console.WriteLine(b);
+        Console.WriteLine(cc);
+
+        var res = ReturningTupple();
+        Console.WriteLine(res.a);
+        Console.WriteLine(res.b);
+
+        ///// it is also possible to use placeholders in tupple   page 235
+
+        var tuppleSwithRes = TuppleSwitch(1, 2);
+        Console.WriteLine(tuppleSwithRes);
+
+    }
+
+    private void SomeMethodWithRefParam(ref int aaaa)
+    {
+        aaaa = 10;
+    }
+
+    private bool TuppleSwitch(int a, int b)
+    {
+        return (a, b) switch
+        {
+            (1, 2) => true,
+            (2, 3) => false,
+            (_, _) => false,
+        };
+    }
+
+    private (int a, int b) ReturningTupple()
+    {
+        return (1, 2);
     }
 
     private int AddExpression(int x, int y) => x + y;
@@ -349,7 +412,12 @@ public class Chapter4
         return a + b;
     }
 
-
+    private void SomeMethodWithOutputs(out int a, out int b, out bool cc)
+    {
+        a = 1;
+        b = 2;
+        cc = true;
+    }
     
 }
 
