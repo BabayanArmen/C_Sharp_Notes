@@ -4,7 +4,7 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Trolsen");
+            // Console.WriteLine("Trolsen");
 
             // (new Chapter3()).Run();
 

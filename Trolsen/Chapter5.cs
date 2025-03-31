@@ -12,9 +12,13 @@ public class Chapter5
         
         var x = new SomeClass1();
         x.Log();
-
+        
         var y = new SomeClass1("aaaa");
         y.Log();
+
+        Console.WriteLine(SomeStaticClass.name);
+        
+        ///// Understanding the Role of Inheritance 262
     }
 }
 
@@ -50,5 +54,10 @@ class SomeStaticClass
     public int getAge()
     {
         return age;
+    }
+
+    public string getName()
+    {
+        return name;
     }
 }
