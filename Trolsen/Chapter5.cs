@@ -6,6 +6,10 @@ public class Chapter5
     {
         // Console.WriteLine("Chapter5");
         
+        Console.WriteLine(SomeStaticClass.name);
+        var staticClass = new SomeStaticClass();
+        Console.WriteLine(staticClass.getAge());
+        
         var x = new SomeClass1();
         x.Log();
 
@@ -34,4 +38,17 @@ class SomeClass1
     }
     
     
+}
+
+
+class SomeStaticClass
+{
+    public static string name = "John";
+
+    public int age = 20;
+
+    public int getAge()
+    {
+        return age;
+    }
 }
