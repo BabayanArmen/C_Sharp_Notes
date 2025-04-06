@@ -25,6 +25,8 @@ public class Chapter5
 class SomeClass1
 {
     public string title;
+
+    public static string someValue = "some value";
     
     public SomeClass1()
     {
