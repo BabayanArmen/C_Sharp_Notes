@@ -19,6 +19,17 @@ public class Chapter5
         Console.WriteLine(SomeStaticClass.name);
         
         ///// Understanding the Role of Inheritance 262
+
+        var p1 = new Person();
+        Console.WriteLine(p1.name);
+        
+        var p2 = new Person("Andrew");
+        Console.WriteLine(p2.name);
+        
+        var p3 = new Person("SomeName", out bool xxxx);
+        Console.WriteLine(xxxx);
+        
+        
     }
 }
 
@@ -61,5 +72,26 @@ class SomeStaticClass
     public string getName()
     {
         return name;
+    }
+}
+
+
+class Person
+{
+    public string name = "asdasdasd";
+    
+    public Person() {}
+
+    public Person(string n)
+    {
+        name = n;
+    }
+
+    public Person(string n, out bool xxxx)
+    {
+        name = n;
+        
+        //// some logic
+        xxxx = true;
     }
 }
