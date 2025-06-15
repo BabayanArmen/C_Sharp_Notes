@@ -7,7 +7,8 @@ public class Chapter5
         // Console.WriteLine("Chapter5");
         
         Console.WriteLine(SomeStaticClass.name);
-        var staticClass = new SomeStaticClass();
+        //// Console.WriteLine(SomeStaticClass.getName()); this gives error
+         var staticClass = new SomeStaticClass();
         Console.WriteLine(staticClass.getAge());
         
         var x = new SomeClass1();
@@ -28,8 +29,18 @@ public class Chapter5
         
         var p3 = new Person("SomeName", out bool xxxx);
         Console.WriteLine(xxxx);
+
+
+        var x1 = new SomeClass();
+        x1.Name = "Andrew";
+        Console.WriteLine(x1.Name);
         
+        var x2 = new SomeClass() { Name = "Andrew" };
+        Console.WriteLine(x2.Name);
         
+
+
+
     }
 }
 
@@ -93,5 +104,17 @@ class Person
         
         //// some logic
         xxxx = true;
+    }
+}
+
+class SomeClass
+{
+    public string Name {get; set;}
+    
+    public SomeClass() {}
+
+    public SomeClass(string name)
+    {
+        Name = name;
     }
 }
