@@ -2,7 +2,12 @@
 
 public class Employee
 {
-    // private string _empName;
-    // private int _empId;
-    // private float _currPay;
+    protected int Age { get; set; }
+    public string Name { get; set; }
+
+    public Employee(string name, int age)
+    {
+        Name = name;
+        Age = age;
+    }
 }
