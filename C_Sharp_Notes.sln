@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trolsen", "Trolsen\Trolsen.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inheritance", "Inheritance\Inheritance.csproj", "{B3F7BF8E-47FB-48CC-8D45-2EBA5B2F6266}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecordInheritance", "RecordInheritance\RecordInheritance.csproj", "{6FCB8812-F18D-4C9A-9D28-EBEC86698648}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{B3F7BF8E-47FB-48CC-8D45-2EBA5B2F6266}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B3F7BF8E-47FB-48CC-8D45-2EBA5B2F6266}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B3F7BF8E-47FB-48CC-8D45-2EBA5B2F6266}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FCB8812-F18D-4C9A-9D28-EBEC86698648}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FCB8812-F18D-4C9A-9D28-EBEC86698648}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FCB8812-F18D-4C9A-9D28-EBEC86698648}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FCB8812-F18D-4C9A-9D28-EBEC86698648}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
